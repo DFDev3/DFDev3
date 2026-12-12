@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Deniss Diaz 👋</h1>
+<h1 align="center">Hi, I'm Deniss Diaz</h1>
 
 <p align="center">
   <b>Full-stack developer</b> · Systems Engineer · Data Science student
