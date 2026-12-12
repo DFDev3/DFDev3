@@ -46,7 +46,6 @@ Public REST API to search, filter and summarize Colombian public contracts from 
 | 2025 – 2026 | **[IApedia](https://github.com/DFDev3/iapedia)** | Full-stack web app with auth, reviews and an admin role (React, Express, PostgreSQL) |
 | 2025 | **[Sembrando Bits](https://github.com/DFDev3/SembrandoBits)** · community project | Dashboard for an IoT soil-monitoring system, co-created with rural women (React, TypeScript) |
 | 2025 | **[Voz Visible](https://github.com/DFDev3/VOZ-VISIBLE)** | Sign language recognition with computer vision and deep learning (TensorFlow, MediaPipe) |
-| 2025 | **[Facial access control](https://github.com/DFDev3/controlAccesoFacial)** · university lab team | Face recognition and RFID access control for a lab entrance, with a FastAPI backend and admin logs |
 | 2023 | **[SenHUB](https://github.com/camilod529/softic-zona-franca)** · 4-person team, Zona Franca | Events and rewards platform for free-trade-zone companies; I built the admin pages for companies, events and prizes, plus login and layout (React, TypeScript, Redux) |
 
 <details>
