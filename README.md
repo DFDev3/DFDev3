@@ -10,7 +10,14 @@
   </a>
 </p>
 
-<p align="center">🌐 Personal website: <i>denissdiaz.vercel.app</i></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/deniss-diaz">
+    <img src="https://img.shields.io/badge/LinkedIn-Deniss%20Diaz-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://denissdiaz.vercel.app">
+    <img src="https://img.shields.io/badge/Website-denissdiaz.vercel.app-black?style=for-the-badge&logo=vercel" />
+  </a>
+</p>
 
 I'm a full-stack developer in Colombia with a degree in **Systems Engineering**, and I'm currently studying for a second degree in **Data Science**.
 
