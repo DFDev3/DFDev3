@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Deniss Diaz 👋</h1>
 
 <p align="center">
-  <b>Full-stack developer</b> · React + TypeScript · Node.js · Python / FastAPI · Laravel · PostgreSQL
+  <b>Full-stack developer</b> · Systems Engineer · Data Science student
 </p>
 
 <p align="center">
@@ -10,37 +10,49 @@
   </a>
 </p>
 
-I'm a full-stack developer in Colombia. I like owning a feature from the database to the screen: designing the schema, writing the API, building the web or mobile interface on top of it, and documenting it so anyone can run it.
+I'm a full-stack developer in Colombia with a degree in **Systems Engineering**, and I'm currently studying for a second degree in **Data Science**.
 
-My projects span web, mobile and applied AI: a public API over Colombian government contract data, a full-stack directory of AI tools with accounts and reviews, a Flutter hiking app for Andean trails, and a webcam sign-language recognizer. Several were team projects, where I split the work with a backend or frontend partner and kept both sides in sync through Git and a shared API contract.
+I have **1.5+ years of hands-on experience** building software in small teams and on my own: web platforms, mobile apps, REST APIs and applied AI, for university labs, community initiatives and public data. I like owning a feature from the database to the screen: designing the schema, writing the API, building the web or mobile interface on top of it, and documenting it so anyone can run it.
 
-I'm **looking for a full-stack developer role** where I can ship product features end to end.
+I'm **looking for a full-stack developer role** where I can ship product features end to end and put data to work.
 
 ---
 
 ## Featured Projects
 
-### 🏛️ [SECOP Contracts API](https://github.com/DFDev3/secop-contracts-api)
-Public REST API to search, filter and summarize Colombian public contracts from SECOP II open data. It loads ~50,000 contracts into PostgreSQL with one command and checks the data as it loads.
-<br>`Python` `FastAPI` `PostgreSQL` `Docker` · 🚧 in development
-
-### 🤖 [IApedia](https://github.com/DFDev3/iapedia)
-Full-stack directory of AI tools: categories, labels, search, reviews and favorites, with JWT accounts, password reset by email and an admin role.
-<br>`React` `TypeScript` `Express` `Prisma` `PostgreSQL`
+### 🏔️ De los Alpes a los Andes
+Hiking platform for Andean trails, developed in a closed two-person team. We built all three parts together: a **Flutter** app for hikers (trail browsing, maps, track pages with color-coded difficulty, accounts and guest mode, community content), a **Django REST API** with tests and **MySQL**, and a **React + TypeScript** admin site for uploading routes and tracks and managing municipalities, all running on **Docker Compose** with Nginx.
+<br>`Flutter` `Dart` `Django REST` `MySQL` `React` `TypeScript` `Docker` · private repository
 
 ### 🤟 [Voz Visible](https://github.com/DFDev3/VOZ-VISIBLE)
 Real-time sign language recognition from a webcam. MediaPipe tracks body and hand landmarks, and a TensorFlow sequence model turns them into words, shown live in a Flask web app.
 <br>`Python` `TensorFlow` `MediaPipe` `Flask`
 
-### 🏔️ De los Alpes a los Andes
-Hiking platform for Andean trails, built as a university team project: a Flutter app for hikers, a Django REST API and a React admin site. **I built most of the mobile app**: trail browsing, track pages with color-coded difficulty, login, register and guest mode, avatars and community content. I also built the admin features for uploading routes and tracks and managing municipalities. The API and infrastructure were built by my teammate, and the project was later completed by another developer.
-<br>`Flutter` `Dart` `flutter_map` `React` `TypeScript` `Django REST` · private repository
+### 🤖 [IApedia](https://github.com/DFDev3/iapedia)
+Full-stack directory of AI tools: categories, labels, search, reviews and favorites, with JWT accounts, password reset by email and an admin role.
+<br>`React` `TypeScript` `Express` `Prisma` `PostgreSQL`
+
+### 🏛️ [SECOP Contracts API](https://github.com/DFDev3/secop-contracts-api)
+Public REST API to search, filter and summarize Colombian public contracts from SECOP II open data. It loads ~50,000 contracts into PostgreSQL with one command and checks the data as it loads.
+<br>`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Docker` · 🚧 in development
+
+---
+
+## Experience
+
+| When | Project | What I did |
+|---|---|---|
+| 2025 – 2026 | **De los Alpes a los Andes** · university team | Mobile app, REST API and admin site for a hiking platform (Flutter, Django, React) |
+| 2025 – 2026 | **[IApedia](https://github.com/DFDev3/iapedia)** | Full-stack web app with auth, reviews and an admin role (React, Express, PostgreSQL) |
+| 2025 | **[Sembrando Bits](https://github.com/DFDev3/SembrandoBits)** · community project | Dashboard for an IoT soil-monitoring system, co-created with rural women (React, TypeScript) |
+| 2025 | **[Voz Visible](https://github.com/DFDev3/VOZ-VISIBLE)** | Sign language recognition with computer vision and deep learning (TensorFlow, MediaPipe) |
+| 2025 | **[Facial access control](https://github.com/DFDev3/controlAccesoFacial)** · university lab team | Face recognition and RFID access control for a lab entrance, with a FastAPI backend and admin logs |
+| 2023 | **[SenHUB](https://github.com/camilod529/softic-zona-franca)** · 4-person team, Zona Franca | Events and rewards platform for free-trade-zone companies; I built the admin pages for companies, events and prizes, plus login and layout (React, TypeScript, Redux) |
 
 <details>
 <summary><b>More projects</b></summary>
 
 - **[Stray to Stay](https://github.com/DFDev3/StraytoStay)**: Android app to improve the animal adoption process, team project (Java, Kotlin, Firebase)
-- **[Sembrando Bits](https://github.com/DFDev3/SembrandoBits)**: dashboard for an IoT soil-monitoring system for rural farms (React, TypeScript, Recharts)
 - **[Shopcart](https://github.com/DFDev3/Shopcart)**: motorcycle-accessories store MVP with search, session cart and checkout validation (PHP)
 - **[Prodify](https://github.com/DFDev3/Prodify)** and **[Unimed](https://github.com/DFDev3/Unimed)**: Laravel web apps
 - **[StockPilot](https://github.com/DFDev3/StockPilot)**: Android catalog app backed by Firestore
@@ -50,15 +62,16 @@ Hiking platform for Andean trails, built as a university team project: a Flutter
 
 ## Tech Stack
 
-**Frontend:** React · TypeScript · Vite · Tailwind CSS · Blade
-<br>**Backend:** Node.js / Express · Python / FastAPI · Flask · PHP / Laravel
-<br>**Data:** PostgreSQL · Prisma · Firebase / Firestore
+**Frontend:** React · TypeScript · Redux Toolkit · Vite · Tailwind CSS
+<br>**Backend:** Node.js / Express · Python / FastAPI · Django REST · Flask · PHP / Laravel
 <br>**Mobile:** Flutter / Dart · Android (Java, Kotlin)
-<br>**Tools:** Docker · Git · JWT auth · TensorFlow / MediaPipe
+<br>**Data:** PostgreSQL · MySQL · SQLAlchemy · Alembic · Prisma · Firebase / Firestore · open data (SECOP II)
+<br>**AI / ML:** TensorFlow / Keras · MediaPipe · OpenCV · NumPy
+<br>**Tools:** Docker / Docker Compose · Git · pytest · JWT auth
 
 ---
 
 ## Currently
 
+- Studying Data Science
 - Building out the core endpoints of the SECOP Contracts API, then deploying it
-- Writing tested backends and clear setup docs for every project
