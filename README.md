@@ -5,17 +5,17 @@
 </p>
 
 <p align="center">
+  <a href="https://denissdiaz.vercel.app">
+    <img src="https://img.shields.io/badge/🌐_Visit_my_portfolio-denissdiaz.vercel.app-111111?style=for-the-badge&labelColor=2563EB" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/deniss-diaz">
-    <img src="https://img.shields.io/badge/LinkedIn-Deniss%20Diaz-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Deniss_Diaz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/deniss-diaz">
-    <img src="https://img.shields.io/badge/LinkedIn-Deniss%20Diaz-blue?style=for-the-badge&logo=linkedin" />
-  </a>
   <a href="https://denissdiaz.vercel.app">
-    <img src="https://img.shields.io/badge/Website-denissdiaz.vercel.app-black?style=for-the-badge&logo=vercel" />
+    <img src="./assets/portfolio-preview.png" width="720" alt="Preview of my portfolio site" />
   </a>
 </p>
 
