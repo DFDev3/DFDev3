@@ -26,21 +26,29 @@ I'm **looking for a full-stack developer role** where I can ship product feature
 
 ## Featured Projects
 
-### 🏛️ [SECOP Contracts API](https://github.com/DFDev3/secop-contracts-api) · main project
+### SECOP Contracts API
 Public REST API to search, filter and summarize Colombian public contracts from SECOP II open data. It loads ~50,000 contracts into PostgreSQL with one command and checks the data as it loads.
-<br>`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Docker` · 🚧 in development
+<br>`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Docker`
 
-### 🏔️ De los Alpes a los Andes
+<a href="https://github.com/DFDev3/secop-contracts-api"><img src="./assets/btn-repo.svg" height="30" alt="View repo" /></a> <img src="./assets/pill-main.svg" height="30" alt="Main project" /> <img src="./assets/pill-wip.svg" height="30" alt="In development" />
+
+### De los Alpes a los Andes
 Hiking platform for Andean trails, developed in a closed two-person team. We built all three parts together: a **Flutter** app for hikers (trail browsing, maps, track pages with color-coded difficulty, accounts and guest mode, community content), a **Django REST API** with tests and **MySQL**, and a **React + TypeScript** admin site for uploading routes and tracks and managing municipalities, all running on **Docker Compose** with Nginx.
-<br>`Flutter` `Dart` `Django REST` `MySQL` `React` `TypeScript` `Docker` · private repository
+<br>`Flutter` `Dart` `Django REST` `MySQL` `React` `TypeScript` `Docker`
 
-### 🤟 [Voz Visible](https://github.com/DFDev3/VOZ-VISIBLE)
+<img src="./assets/pill-private.svg" height="30" alt="Private repository" />
+
+### Voz Visible
 Real-time sign language recognition from a webcam. MediaPipe tracks body and hand landmarks, and a TensorFlow sequence model turns them into words, shown live in a Flask web app.
 <br>`Python` `TensorFlow` `MediaPipe` `Flask`
 
-### 🤖 [IApedia](https://github.com/DFDev3/iapedia)
+<a href="https://github.com/DFDev3/VOZ-VISIBLE"><img src="./assets/btn-repo.svg" height="30" alt="View repo" /></a>
+
+### IApedia
 Full-stack directory of AI tools: categories, labels, search, reviews and favorites, with JWT accounts, password reset by email and an admin role.
 <br>`React` `TypeScript` `Express` `Prisma` `PostgreSQL`
+
+<a href="https://github.com/DFDev3/iapedia"><img src="./assets/btn-repo.svg" height="30" alt="View repo" /></a>
 
 ---
 
