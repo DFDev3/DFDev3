@@ -10,6 +10,8 @@
   </a>
 </p>
 
+<p align="center">🌐 Personal website: <i>coming soon</i></p>
+
 I'm a full-stack developer in Colombia with a degree in **Systems Engineering**, and I'm currently studying for a second degree in **Data Science**.
 
 I have **1.5+ years of hands-on experience** building software in small teams and on my own: web platforms, mobile apps, REST APIs and applied AI, for university labs, community initiatives and public data. I like owning a feature from the database to the screen: designing the schema, writing the API, building the web or mobile interface on top of it, and documenting it so anyone can run it.
@@ -19,6 +21,10 @@ I'm **looking for a full-stack developer role** where I can ship product feature
 ---
 
 ## Featured Projects
+
+### 🏛️ [SECOP Contracts API](https://github.com/DFDev3/secop-contracts-api) · main project
+Public REST API to search, filter and summarize Colombian public contracts from SECOP II open data. It loads ~50,000 contracts into PostgreSQL with one command and checks the data as it loads.
+<br>`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Docker` · 🚧 in development
 
 ### 🏔️ De los Alpes a los Andes
 Hiking platform for Andean trails, developed in a closed two-person team. We built all three parts together: a **Flutter** app for hikers (trail browsing, maps, track pages with color-coded difficulty, accounts and guest mode, community content), a **Django REST API** with tests and **MySQL**, and a **React + TypeScript** admin site for uploading routes and tracks and managing municipalities, all running on **Docker Compose** with Nginx.
@@ -32,16 +38,13 @@ Real-time sign language recognition from a webcam. MediaPipe tracks body and han
 Full-stack directory of AI tools: categories, labels, search, reviews and favorites, with JWT accounts, password reset by email and an admin role.
 <br>`React` `TypeScript` `Express` `Prisma` `PostgreSQL`
 
-### 🏛️ [SECOP Contracts API](https://github.com/DFDev3/secop-contracts-api)
-Public REST API to search, filter and summarize Colombian public contracts from SECOP II open data. It loads ~50,000 contracts into PostgreSQL with one command and checks the data as it loads.
-<br>`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Docker` · 🚧 in development
-
 ---
 
 ## Experience
 
 | When | Project | What I did |
 |---|---|---|
+| 2026 | **[SECOP Contracts API](https://github.com/DFDev3/secop-contracts-api)** · solo | Public REST API over Colombian public-contract open data (FastAPI, SQLAlchemy, PostgreSQL, Docker) |
 | 2025 – 2026 | **De los Alpes a los Andes** · university team | Mobile app, REST API and admin site for a hiking platform (Flutter, Django, React) |
 | 2025 – 2026 | **[IApedia](https://github.com/DFDev3/iapedia)** | Full-stack web app with auth, reviews and an admin role (React, Express, PostgreSQL) |
 | 2025 | **[Sembrando Bits](https://github.com/DFDev3/SembrandoBits)** · community project | Dashboard for an IoT soil-monitoring system, co-created with rural women (React, TypeScript) |
